@@ -97,6 +97,23 @@
   })
 
   /**
+   * Close mobile nav on click outside
+   */
+  document.addEventListener('click', function(e) {
+    const header = select('#header')
+    const navToggle = select('.mobile-nav-toggle')
+    const body = select('body')
+
+    if (body.classList.contains('mobile-nav-active')) {
+      if (!header.contains(e.target) && !navToggle.contains(e.target)) {
+        body.classList.remove('mobile-nav-active')
+        navToggle.classList.add('bi-list')
+        navToggle.classList.remove('bi-x')
+      }
+    }
+  })
+
+  /**
    * Scrool with ofset on links with a class name .scrollto
    */
   on('click', '.scrollto', function(e) {
