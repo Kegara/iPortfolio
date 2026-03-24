@@ -141,22 +141,6 @@
     });
   }
 
-  /**
-   * Technologies animation
-   */
-  let TechnologiesContent = select('.Technologies');
-  if (TechnologiesContent) {
-    new Waypoint({
-      element: TechnologiesContent,
-      offset: '80%',
-      handler: function(direction) {
-        let progress = select('.progress .progress-bar', true);
-        progress.forEach((el) => {
-          el.style.width = el.getAttribute('aria-valuenow') + '%'
-        });
-      }
-    })
-  }
 
   /**
    * Porfolio isotope and filter
