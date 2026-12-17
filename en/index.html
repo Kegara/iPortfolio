@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kevin García — Backend Engineer</title>
+<meta name="description" content="Software Engineer focused on backend: TypeScript, NestJS, Node.js, Kafka, AWS, Docker, and Kubernetes. Experience in distributed systems and payments. Available for senior remote roles.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kevin García — Backend Engineer">
+<meta property="og:description" content="Ingeniero de Software con enfoque en backend: TypeScript, NestJS, Node.js, Kafka, AWS, Docker y Kubernetes. Experience en sistemas distribuidos y pagos.">
+<meta property="og:image" content="../assets/img/Social-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#070708">
+<!-- Tailwind bundle local -->
+<link rel="stylesheet" href="../assets/vendor/tailwind/tailwind.min.css">
+<!-- Capa de diseño personalizada -->
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+<!-- ======================== NAVEGACIÓN ======================== -->
+<header class="nav" id="nav" role="banner">
+  <div class="container nav__wrap">
+    <a class="nav__brand" href="#top" aria-label="Home page">
+      <span class="nav__mark" aria-hidden="true">K</span>
+      Kevin García
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a class="nav__link" href="#sobre-mi">About</a>
+      <a class="nav__link" href="#experiencia">Experience</a>
+      <a class="nav__link" href="#casos">Contributions</a>
+      <a class="nav__link" href="#stack">Stack</a>
+      <a class="nav__link" href="#contacto">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <div class="nav__lang" aria-label="Idioma">
+        <a href="../" lang="es">ES</a><span aria-hidden="true">|</span><span class="nav__lang--active">EN</span>
+      </div>
+      <a class="btn btn--accent" href="#contacto">Contact</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Open menu" aria-controls="nav-menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="nav__panel" id="nav-menu" role="navigation" aria-label="Mobile menu" hidden>
+    <div class="container nav__panel-grid">
+      <a class="nav__panel-link" href="#sobre-mi">About</a>
+      <a class="nav__panel-link" href="#experiencia">Experience</a>
+      <a class="nav__panel-link" href="#casos">Contributions</a>
+      <a class="nav__panel-link" href="#stack">Stack</a>
+      <a class="nav__panel-link" href="#contacto">Contact</a>
+      <a class="nav__panel-link" href="../" lang="es">Español (ES)</a>
+      <a class="nav__panel-link btn btn--accent" href="mailto:mr.kegara@gmail.com?subject=Consulta:%20rol%20senior%20backend%20remoto">Contact via email</a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="mt-4">
+
+    <!-- ======================== HERO ======================== -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="container hero__content">
+      <div class="hero__text">
+        <p class="hero__kicker">Software Engineer</p>
+        <h1 id="hero-title">Backend engineer for distributed systems &amp; payments</h1>
+        <p class="hero__subtitle">Software Engineer with 4+ years of experience in backend and Full Stack systems. Led the technical architecture of a multi-provider payment collection service focused on idempotency, traceability, and observability.</p>
+
+        <div class="hero__rotating" aria-live="polite" aria-atomic="true" role="status">
+          <span class="hero__rotating-prefix">Stack: </span>
+          <span class="hero__rotating-word" id="rotating-word">TypeScript, NestJS, Kafka</span>
+          <br class=""></br>
+        </div>
+
+        <div class="hero__ctas">
+          <a class="btn btn--accent" href="#casos">View contributions</a>
+          <a class="btn btn--ghost" href="#contacto">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+  <!-- ======================== SOBRE MÍ ======================== -->
+  <section class="section" id="sobre-mi" aria-labelledby="sobre-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">About</p>
+        <h2 id="sobre-title">Backend-focused Software Engineer</h2>
+      </header>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>Software Engineer with 4+ years of experience in backend and Full Stack systems. I took technical leadership of a multi-provider payment collection service focused on idempotency, traceability, and observability. Experienced with TypeScript, NestJS, Kafka, AWS SQS, Vue.js, and Nuxt.</p>
+          <p>I apply Clean Architecture, Domain-Driven Design, and CQRS to build reliable, maintainable, and observable services.</p>
+        </div>
+        <dl class="about__facts">
+          <div><dt>Focus</dt><dd>Backend, distributed systems, payments</dd></div>
+          <div><dt>Location</dt><dd>Cancún, Quintana Roo, Mexico</dd></div>
+          <div><dt>Availability</dt><dd>Remote · International &amp; Latin America</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+  <!-- ======================== EXPERIENCIA ======================== -->
+  <section class="section" id="experiencia" aria-labelledby="exp-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Experience</p>
+        <h2 id="exp-title">Professional experience</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal" style="--i: 0">
+          <div class="timeline__dot dot--P">P</div>
+          <time class="timeline__date" datetime="2026-12">Jul 2022 – Dec 2026</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Software Engineer II</h3>
+            <p class="timeline__org">Hospitality company · Remote</p>
+            <ul class="timeline__bullets">
+              <li>Collaborated with Product Managers and stakeholders to translate business rules and requirements into scalable technical solutions.</li>
+              <li>Designed and built Full Stack solutions using NestJS, Vue.js, and Nuxt on architectures based on Domain-Driven Design, Clean Architecture, and CQRS.</li>
+              <li>Implemented observability for monitoring, performance analysis, operational dashboards, and production incident support.</li>
+              <li>Built microservices communicating via REST, GraphQL, message queues, and APIs, connected to NoSQL and relational databases.</li>
+              <li>Managed resources, analyzed logs, and ran load tests in containerized and orchestrated environments alongside DevOps and QA.</li>
+              <li>Optimized critical services through refactoring focused on performance, scalability, and maintainability.</li>
+              <li>Produced production reports and analyses to drive metric-based continuous improvements.</li>
+              <li>Mentored developers and QA through technical onboarding, architecture, and best-practices sessions.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item reveal" style="--i: 1">
+          <div class="timeline__dot dot--F">F</div>
+          <time class="timeline__date" datetime="2022-07">Jun 2022 – Jul 2022</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Freelance Web Developer</h3>
+            <p class="timeline__org">Independent projects · Cancún</p>
+            <ul class="timeline__bullets">
+              <li>Led web application development with Laravel and Vue.js from UX designs.</li>
+              <li>Integrated a scheduled background process with third-party APIs.</li>
+              <li>Managed development and production environments on a hosting provider with version control and CI/CD.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item reveal" style="--i: 2">
+          <div class="timeline__dot dot--W">W</div>
+          <time class="timeline__date" datetime="2022-06">Jan 2022 – Jun 2022</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Full Stack Engineer</h3>
+            <p class="timeline__org">Digital agency · Cancún</p>
+            <ul class="timeline__bullets">
+              <li>Built Laravel projects focused on code quality and best practices, including blogs and REST APIs.</li>
+              <li>Guided the adoption and implementation of a modern Laravel stack to improve development efficiency.</li>
+              <li>Collaborated on landing page development using Nuxt.js.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item reveal" style="--i: 3">
+          <div class="timeline__dot dot--U">U</div>
+          <time class="timeline__date" datetime="2021-12">Dec 2020 – Dec 2021</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Project Lead</h3>
+            <p class="timeline__org">Public university · Cancún</p>
+            <ul class="timeline__bullets">
+              <li>Built four online platforms to showcase the academic programs of institutions in Quintana Roo.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+ <section class="section" id="casos" aria-labelledby="casos-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Case studies</p>
+        <h2 id="casos-title">Solved problems</h2>
+        <p class="section__lead">High-level overviews of technical challenges, approach, and key takeaways.</p>
+      </header>
+
+      <div class="cases__grid">
+
+        <article class="case-card reveal" style="--i: 0">
+          <header class="case-card__head">
+            <span class="case-card__tag">Payment systems</span>
+            <h3 class="case-card__title">Duplicate charge protection</h3>
+          </header>
+          <div class="case-card__body">
+            <div class="case-card__section">
+              <h4 class="case-card__label">Problem</h4>
+              <p>Preventing the same charge from being processed twice during retries, network drops, or ambiguous responses from payment providers.</p>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Approach</h4>
+              <ul>
+                <li>Domain-level idempotency keys to deduplicate requests.</li>
+                <li>Explicit state machine for every transaction.</li>
+                <li>Periodic reconciliation to detect and fix inconsistencies.</li>
+              </ul>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Takeaway</h4>
+              <p>Designing deduplication before scaling prevents costly operational issues in production.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--i: 1">
+          <header class="case-card__head">
+            <span class="case-card__tag">Observability</span>
+            <h3 class="case-card__title">Production monitoring &amp; alerts</h3>
+          </header>
+          <div class="case-card__body">
+            <div class="case-card__section">
+              <h4 class="case-card__label">Problem</h4>
+              <p>Lack of visibility into distributed services when incidents happen outside business hours.</p>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Approach</h4>
+              <ul>
+                <li>Dashboards with key business and infrastructure metrics.</li>
+                <li>Threshold and anomaly-based alerts for fast response.</li>
+                <li>Centralized logging to trace requests across services.</li>
+              </ul>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Takeaway</h4>
+              <p>Observing the system before it fails drastically reduces incident resolution time.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--i: 2">
+          <header class="case-card__head">
+            <span class="case-card__tag">Architecture</span>
+            <h3 class="case-card__title">Asynchronous event processing</h3>
+          </header>
+          <div class="case-card__body">
+            <div class="case-card__section">
+              <h4 class="case-card__label">Problem</h4>
+              <p>Traffic spikes saturating synchronous services and degrading the end-user experience.</p>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Approach</h4>
+              <ul>
+                <li>Decoupling producers and consumers via message queues.</li>
+                <li>Independent workers processing events in the background.</li>
+                <li>Retry policies with backoff for transient failures.</li>
+              </ul>
+            </div>
+            <div class="case-card__section">
+              <h4 class="case-card__label">Takeaway</h4>
+              <p>Separating ingestion from execution keeps the system responsive under heavy load.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+<!-- Diagrama SVG de tres capas -->
+      <figure class="diagram" aria-labelledby="diagram-title">
+        <figcaption id="diagram-title" class="diagram__title">Three-layer architecture</figcaption>
+        <svg class="diagram__svg" viewBox="0 0 720 300" role="img" aria-label="Diagrama de tres capas: Datos y registro, Dominio y Aplicación, con flechas de flujo entre ellas.">
+          <defs>
+            <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+              <path d="M0,0 L0,7 L9,3.5 Z" fill="#c9a24f"></path>
+            </marker>
+            <linearGradient id="layer1" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.12"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
+            </linearGradient>
+            <linearGradient id="layer2" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.08"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
+            </linearGradient>
+            <linearGradient id="layer3" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.06"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
+            </linearGradient>
+          </defs>
+
+          <!-- Capa 1: Datos y registro -->
+          <g class="diagram__layer">
+            <rect x="50" y="190" width="190" height="80" rx="8" fill="url(#layer1)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
+            <text x="145" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Datos y registro</text>
+            <text x="145" y="242" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">registro de eventos</text>
+            <text x="145" y="256" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">estado de transacciones</text>
+          </g>
+
+          <!-- Capa 2: Dominio -->
+          <g class="diagram__layer">
+            <rect x="265" y="110" width="190" height="140" rx="8" fill="url(#layer2)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
+            <text x="360" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Dominio</text>
+            <text x="360" y="162" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">reglas de negocio</text>
+            <text x="360" y="178" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">idempotencia</text>
+            <text x="360" y="194" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">estados y transiciones</text>
+          </g>
+
+          <!-- Capa 3: Aplicación -->
+          <g class="diagram__layer">
+            <rect x="480" y="40" width="190" height="180" rx="8" fill="url(#layer3)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
+            <text x="575" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Aplicación</text>
+            <text x="575" y="92" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">orquestación de servicios</text>
+            <text x="575" y="108" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">colas y workers</text>
+            <text x="575" y="124" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">APIs y webhooks</text>
+            <text x="575" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">monitoreo y alertas</text>
+          </g>
+
+          <!-- Flechas -->
+          <path d="M575 220 L575 240" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
+          <path d="M360 250 L360 270" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
+          <path d="M145 190 L145 170" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
+          <path d="M360 110 L360 90" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
+
+          <!-- Etiquetas de flujo -->
+          <text x="610" y="235" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">persistir</text>
+          <text x="395" y="265" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">validar</text>
+          <text x="180" y="180" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">consultar</text>
+          <text x="395" y="100" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">ejecutar</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+  <!-- ======================== STACK ======================== -->
+  <section class="section" id="stack" aria-labelledby="stack-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Stack</p>
+        <h2 id="stack-title">Technologies by discipline</h2>
+      </header>
+      <div class="stack__grid">
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg>Backend</h3>
+          <ul>
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>NestJS</li>
+            <li>REST</li>
+            <li>GraphQL</li>
+            <li>gRPC</li>
+            <li>Kafka</li>
+            <li>AWS SQS</li>
+          </ul>
+        </div>
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>Architecture</h3>
+          <ul>
+            <li>Domain-Driven Design</li>
+            <li>Clean Architecture</li>
+            <li>CQRS</li>
+            <li>Microservicios</li>
+            <li>Sistemas Distribuidos</li>
+          </ul>
+        </div>
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Frontend</h3>
+          <ul>
+            <li>Vue.js</li>
+            <li>Nuxt.js</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>Cloud &amp; Observabilidad</h3>
+          <ul>
+            <li>AWS (SQS, CloudWatch)</li>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>Helm</li>
+            <li>Observabilidad</li>
+            <li>CI/CD</li>
+          </ul>
+        </div>
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>Databases</h3>
+          <ul>
+            <li>MongoDB</li>
+            <li>SQL Server</li>
+            <li>MySQL</li>
+            <li>TypeORM</li>
+            <li>Mongoose</li>
+          </ul>
+        </div>
+        <div class="stack__group">
+          <h3><svg class="stack__head-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Testing</h3>
+          <ul>
+            <li>Jest</li>
+            <li>Playwright</li>
+            <li>Unit Testing</li>
+            <li>End-to-End</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+  <!-- ======================== EDUCACIÓN ======================== -->
+  <section class="section" id="educacion" aria-labelledby="educ-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Educación</p>
+        <h2 id="educ-title">Formación académica</h2>
+      </header>
+      <div class="timeline">
+        <div class="timeline__item reveal" style="--i: 4">
+          <time class="timeline__date" datetime="2021-12">2018 – 2021</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Ingeniería en Software</h3>
+            <p class="timeline__org">Universidad pública · Cancún</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+  <!-- ======================== CERTIFICACIONES E IDIOMAS ======================== -->
+  <section class="section" id="certificaciones" aria-labelledby="cert-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Certifications & Languages</p>
+        <h2 id="cert-title">Certifications & languages</h2>
+      </header>
+      <dl class="about__facts">
+        <div><dt>Certifications</dt><dd>Cloud Fundamentals • English Certificate (78/100) • Data Fundamentals</dd></div>
+        <div><dt>Courses</dt><dd>TypeScript, JavaScript Moderno, ES2024, APIs HTML5 • Desarrollo web online</dd></div>
+        <div><dt>Languages</dt><dd>Spanish (Native) • English (B2)</dd></div>
+      </dl>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <button type="button" class="section-divider-arrow" aria-label="Ir a la siguiente secci�n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+
+<!-- ======================== CONTACTO ======================== -->
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Contact</p>
+        <h2 id="contacto-title">Hablemos de la oportunidad</h2>
+        <p class="section__lead">Disponible para roles senior backend remotos. Para que la conversación vaya directo a la oferta, indíca en el asunto el rol, el rango salarial y la modalidad.</p>
+      </header>
+      <div class="contact__actions">
+        <a class="btn btn--accent btn--wide" href="mailto:mr.kegara@gmail.com?subject=Consulta:%20rol%20senior%20backend%20remoto&amp;body=Hola%20Kevin,%20me%20interesa%20hablar%20sobre%20una%20oposici%C3%B3n%20senior%20backend%20remoto.%0A%0ARol:%20%0ARango%20salarial:%20%0AModalidad:%20%0A%0AContexto:%20">Contact via email</a>
+      </div>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/kegara" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect width="4" height="12" x="2" y="9" rx="2"/>
+            <circle cx="4" cy="4" r="2"/>
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          </svg>
+        </a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/kegara" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-.77-.01-1.49-2.013.365-2.44-.975-2.44-.975-.414-1.041-1.01-1.39-1.01-1.39-.836-.573.063-.561.063-.561 1.204.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.333-.57-1.46-.106-3.04 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.464 1.59.03 2.97-.106 3.04.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.475 5.92.43.372.823 1.102.823 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="nav__brand" href="#top" aria-label="Home page">
+          <span class="nav__mark" aria-hidden="true">K</span>
+          Kevin García
+        </a>
+        <p class="footer__lede">Backend-focused Software Engineer: TypeScript, NestJS, Node.js, Kafka, AWS, Docker, and Kubernetes. Available for remote work.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Quick links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#sobre-mi">About</a></li>
+          <li><a href="#experiencia">Experience</a></li>
+          <li><a href="#casos">Contributions</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contacto">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Profiles">
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://linkedin.com/in/kegara" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/kegara" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="mailto:mr.kegara@gmail.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__legal">&copy; 2026 Kevin García. Designed and built by me.</p>
+    <a class="footer__top" href="#top" aria-label="Volver arriba">↑ Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  // ---------- Rotating hero text ----------
+  const rotatingWords = [
+    'TypeScript y NestJS',
+    'Architectures orientadas a eventos',
+    'Sistemas de pagos confiables',
+    'Node.js y AWS',
+  ];
+  const rotatingEl = document.getElementById('rotating-word');
+  let rotatingIndex = 0;
+  let rotatingTimer = null;
+
+  function rotateWord() {
+    if (!rotatingEl) return;
+    rotatingIndex = (rotatingIndex + 1) % rotatingWords.length;
+    rotatingEl.style.opacity = '0';
+    rotatingEl.style.transform = 'translateY(8px)';
+    setTimeout(() => {
+      rotatingEl.textContent = rotatingWords[rotatingIndex];
+      rotatingEl.style.opacity = '1';
+      rotatingEl.style.transform = 'translateY(0)';
+    }, 180);
+  }
+
+  function startRotating() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    rotatingTimer = setInterval(rotateWord, 3000);
+  }
+  function stopRotating() {
+    if (rotatingTimer) clearInterval(rotatingTimer);
+  }
+
+  if (rotatingEl) {
+    rotatingEl.style.transition = 'opacity 180ms ease, transform 180ms ease';
+    startRotating();
+    const hero = document.getElementById('hero');
+    if (hero) {
+      hero.addEventListener('mouseenter', stopRotating);
+      hero.addEventListener('mouseleave', startRotating);
+      hero.addEventListener('focusin', stopRotating);
+      hero.addEventListener('focusout', startRotating);
+    }
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    mq.addEventListener?.('change', (e) => {
+      if (e.matches) stopRotating(); else startRotating();
+    });
+  }
+
+  // ---------- Nav scroll style + mobile menu ----------
+  const nav = document.getElementById('nav');
+  const navToggle = document.querySelector('.nav__toggle');
+  const navPanel = document.getElementById('nav-menu');
+  const navLinks = document.querySelectorAll('.nav__link, .nav__panel-link');
+
+  function onScroll() {
+    if (!nav) return;
+    if (window.scrollY > 24) nav.classList.add('nav--scrolled');
+    else nav.classList.remove('nav--scrolled');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function closeMobileMenu() {
+    if (!navToggle || !navPanel) return;
+    navToggle.setAttribute('aria-expanded', 'false');
+    navPanel.hidden = true;
+    document.body.style.overflow = '';
+  }
+  function openMobileMenu() {
+    if (!navToggle || !navPanel) return;
+    navToggle.setAttribute('aria-expanded', 'true');
+    navPanel.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function toggleMobileMenu() {
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    expanded ? closeMobileMenu() : openMobileMenu();
+  }
+  if (navToggle && navPanel) {
+    navToggle.addEventListener('click', toggleMobileMenu);
+    navLinks.forEach(a => a.addEventListener('click', closeMobileMenu));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !navPanel.hidden) closeMobileMenu();
+    });
+    document.addEventListener('click', (e) => {
+      if (!navPanel.hidden && !nav.contains(e.target)) closeMobileMenu();
+    });
+  }
+
+  // ---------- Active section highlight ----------
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinksMap = {};
+  document.querySelectorAll('.nav__link').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href && href.startsWith('#')) navLinksMap[href.slice(1)] = a;
+  });
+  function highlightActive() {
+    let current = '';
+    sections.forEach(sec => {
+      const rect = sec.getBoundingClientRect();
+      if (rect.top <= 120 && rect.bottom >= 120) current = sec.id;
+    });
+    Object.entries(navLinksMap).forEach(([id, el]) => {
+      el.classList.toggle('nav__link--active', id === current);
+    });
+  }
+  window.addEventListener('scroll', highlightActive, { passive: true });
+  highlightActive();
+
+  // ---------- Smooth scroll ----------
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const targetId = this.getAttribute('href').slice(1);
+      const target = document.getElementById(targetId);
+      if (target) {
+        e.preventDefault();
+        const navHeight = nav?.offsetHeight || 0;
+        const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ---------- Reveal on scroll ----------
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal--visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('reveal--visible'));
+  }
+
+  // ---------- Section divider arrows ----------
+  document.querySelectorAll('.section-divider-arrow').forEach(btn => {
+    btn.addEventListener('click', () => {
+      let next = btn.nextElementSibling;
+      while (next && next.tagName !== 'SECTION' && next.tagName !== 'FOOTER') {
+        next = next.nextElementSibling;
+      }
+      if (next) {
+        const navHeight = nav?.offsetHeight || 0;
+        const top = next.getBoundingClientRect().top + window.scrollY - navHeight;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ---------- Reading progress bar ----------
+  const progressBar = document.getElementById('reading-progress');
+  if (progressBar) {
+    const updateProgress = () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = pct.toFixed(2) + '%';
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  }
+
+  // ---------- Cursor glow ----------
+  if (
+    window.matchMedia('(pointer: fine)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    glow.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(glow);
+
+    let rafId = null;
+    let mx = 0;
+    let my = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      if (!glow.classList.contains('cursor-glow--active')) {
+        glow.classList.add('cursor-glow--active');
+      }
+      if (!rafId) {
+        rafId = requestAnimationFrame(() => {
+          glow.style.left = mx + 'px';
+          glow.style.top = my + 'px';
+          rafId = null;
+        });
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      glow.classList.remove('cursor-glow--active');
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>

@@ -848,6 +848,26 @@ button:focus-visible {
 .nav__cta {
   display: flex;
   align-items: center;
+  gap: 1rem;
+}
+.nav__lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.nav__lang a {
+  color: var(--color-ink-soft);
+  text-decoration: none;
+}
+.nav__lang a:hover,
+.nav__lang .nav__lang--active {
+  color: var(--color-accent);
+  font-weight: 600;
 }
 .nav__toggle {
   display: none;
