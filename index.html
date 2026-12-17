@@ -13,15 +13,13 @@
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#070708">
-<!-- Tipografía: display serif + cuerpo sans + mono técnico (Google Fonts) -->
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+Pro:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap">
 <!-- Tailwind bundle local -->
 <link rel="stylesheet" href="assets/vendor/tailwind/tailwind.min.css">
 <!-- Capa de diseño personalizada -->
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 
 <!-- ======================== NAVEGACIÓN ======================== -->
 <header class="nav" id="nav" role="banner">
@@ -517,6 +515,7 @@
       </nav>
     </div>
     <p class="footer__legal">&copy; 2026 Kevin García. Diseño y código propios.</p>
+    <a class="footer__top" href="#top" aria-label="Volver arriba">↑ Volver arriba</a>
   </div>
 </footer>
 
@@ -660,6 +659,18 @@
     revealEls.forEach(el => io.observe(el));
   } else {
     revealEls.forEach(el => el.classList.add('reveal--visible'));
+  }
+
+  // ---------- Reading progress bar ----------
+  const progressBar = document.getElementById('reading-progress');
+  if (progressBar) {
+    const updateProgress = () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = pct.toFixed(2) + '%';
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
   }
 
   // ---------- Cursor glow ----------
