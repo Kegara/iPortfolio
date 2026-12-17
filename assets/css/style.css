@@ -958,6 +958,40 @@ button:focus-visible {
   .btn--wide { min-width: 0; width: 100%; }
 }
 
+@media (min-width: 1024px) {
+  .section:nth-of-type(odd) {
+  background-image:
+    radial-gradient(ellipse 55% 45% at 85% 25%, rgba(201, 162, 74, 0.06), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 15% 75%, rgba(30, 58, 74, 0.1), transparent 70%);
+}
+.section:nth-of-type(even) {
+    position: relative;
+    overflow: hidden;
+  }
+  .section:nth-of-type(even)::before,
+  .section:nth-of-type(even)::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 14rem;
+    pointer-events: none;
+    opacity: 0.22;
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+  .section:nth-of-type(even)::before {
+    left: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 400' fill='none'%3E%3Cpath d='M0 40 C90 40, 40 150, 120 180 C170 200, 70 290, 140 340 C165 360, 120 390, 0 395' stroke='%23C9A24A' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-position: left center;
+  }
+  .section:nth-of-type(even)::after {
+    right: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 400' fill='none'%3E%3Cpath d='M180 20 C90 60, 150 160, 70 200 C20 225, 110 300, 50 350 C25 370, 90 390, 180 395' stroke='%23C9A24A' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-position: right center;
+  }
+}
+
 @media (min-width: 1440px) {
   .container { max-width: 75rem; }
 }
@@ -994,6 +1028,11 @@ button:focus-visible {
 }
 .btn--ghost:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .btn--wide { min-width: 12.5rem; }
+.section:nth-of-type(odd) {
+  background-image:
+    radial-gradient(ellipse 55% 45% at 85% 25%, rgba(201, 162, 74, 0.06), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 15% 75%, rgba(30, 58, 74, 0.1), transparent 70%);
+}
 .section:nth-of-type(even) {
   background-color: #0b0b0e;
   border-top: 1px solid var(--color-border-soft);
