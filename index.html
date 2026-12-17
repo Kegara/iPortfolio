@@ -1,473 +1,249 @@
-<!DOCTYPE html>
-<html lang="es">
-
+<!doctype html>
+<html lang="es" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Kevin García | Ingeniero de Software Senior</title>
-  <meta content="Ingeniero de Software Senior especializado en DDD, Arquitectura Limpia y Sistemas Backend Escalables." name="description">
-  <meta content="Ingeniero de Software Senior, NestJS, Diseño Orientado al Dominio, Arquitectura Limpia, CQRS, Node.js, TypeScript, Microservicios" name="keywords">
-  
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="./assets/img/Social-share.png" />
-  <meta name="twitter:description" content="Ingeniero de Software Senior | Arquitecto Backend" />
-  <meta property="og:title" content="Portafolio de Kevin García" />
-  <meta property="og:image" content="./assets/img/Social-share.png">
-  <meta property="og:description" content="Diseño y construcción de sistemas backend escalables utilizando DDD, Arquitectura Limpia y CQRS." />
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kevin García: Ingeniero de Software Senior para sistemas backend y Full Stack</title>
+<meta name="description" content="Ingeniero de Software Senior con más de 4 años de experiencia en sistemas backend y Full Stack. Lideró un servicio de cobranza con 4 proveedores de pago, foco en idempotencia, trazabilidad y observabilidad. Cancún, Quintana Roo, México.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kevin García: Ingeniero de Software Senior">
+<meta property="og:description" content="Ingeniero de Software Senior con más de 4 años de experiencia en sistemas backend y Full Stack.">
+<meta property="og:image" content="./share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png">
+<meta name="theme-color" content="#ffffff">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f4f4f4; --p-ink: #111111; --p-muted: #6b6b6b;
+  --p-accent: #1a4be0; --p-accent-ink: #ffffff; --p-action: #1a4be0; --p-action-ink: #ffffff;
+  --p-inv-bg: #111111; --p-inv-surface: #1c1c1c; --p-inv-ink: #f4f4f4; --p-inv-muted: #a3a3a3;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #111111; --p-inv-action: #ffffff; --p-inv-action-ink: #111111;
+  --font-display: system-ui, -apple-system, "Segoe UI", sans-serif; --font-text: system-ui, -apple-system, "Segoe UI", sans-serif; --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400; --display-tracking: -0.025em;
+  --nav: 72px; --padt: 120px; --padb: 72px; --hgap: 48px; --hpadb: 64px; --bar: 0px;
+  --container: 1280px; --gut: 80px; --pad: var(--gut); --gutter: 24px;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --section: 40px; --section-band: 56px; --head-gap: 48px; --card-pad: 16px; --card-gap: 16px;
+  --t-label: 13px; --t-small: 14px; --t-body: 16px; --t-lead: 18px; --t-card: 18px; --t-h3: 24px;
+  --t-h2: clamp(30px, 1.72vw + 23.3px, 48px); --t-h1: clamp(38px, 3.24vw + 25.4px, 72px);
+  --t-stat: clamp(28px, .952vw + 24.29px, 38px);
+  --r-sm: 8px; --r-md: 12px; --r-lg: 20px; --r-btn: 8px;
+  --btn-h: 44px; --btn-h-sm: 36px; --nav-h: var(--nav); --icon: 16px;
+  --ease: cubic-bezier(.2, .8, .2, 1); --dur: 180ms;
+}
+html[data-radius="soft"] .card { --c-r: var(--r-lg); }
+html[data-radius="soft"] .panel { --p-r: var(--r-md); }
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+/* Tiles and cards */
+.tile {
+  background: var(--p-surface);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.tile__media { width: 100%; height: auto; display: block; }
+.tile__body { padding: var(--card-pad); }
+.tile__title { font-size: var(--t-h3); margin: 0 0 8px 0; color: var(--p-ink); }
+.tile__body-text { font-size: var(--t-body); color: var(--p-muted); margin: 0; line-height: 1.5; }
+.link { color: var(--p-accent); text-decoration: none; transition: color 0.2s ease; display: inline-block; }
+.link:hover { color: var(--p-accent-ink); }
+.link .m-arrow { display: inline-block; vertical-align: middle; margin-left: 4px; }
+.m-arrow { width: 12px; height: 12px; fill: currentColor; }
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-</head>
-
-<body>
-
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-      <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="Kevin García" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Kevin García</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://github.com/kegara" target="_blank"><i class='bx bxl-github'></i></a>
-          <a href="https://linkedin.com/in/kegara" target="_blank"><i class="bx bxl-linkedin"></i></a>
-        </div>
-      </div>
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Inicio</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>Perfil</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Trayectoria</span></a></li>
-          <li><a href="#technologies" class="nav-link scrollto"><i class='bx bx-code-alt'></i><span>Habilidades</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i><span>Proyectos</span></a></li>
-        </ul>
-      </nav>
+/* skill tags */
+.skill-tag {
+  display: inline-block;
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--p-ink);
+  background: var(--p-surface);
+  border: 1px solid #d0d0d0;
+  border-radius: 2px;
+  padding: 2px 6px;
+  margin: 2px 4px 2px 0;
+}
+@media (max-width: 639px) { .skill-tag { font-size: 12px; padding: 1px 4px; } }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<!-- NAV -->
+<header class="nav nav--split" id="header">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">K</span>Kevin García</a>
+    <nav class="nav__links" aria-label="Principal">
+      <a class="nav__link" href="#services">Servicios</a>
+      <a class="nav__link" href="#trayectoria">Trayectoria</a>
+      <a class="nav__link" href="#tecnologias">Tecnologías</a>
+      <a class="nav__link" href="#portafolio">Portafolio</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#contacto">Contacto</a>
     </div>
-  </header>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menú"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1 class="gradient-text">Kevin García</h1>
-      <p>Construyo <span class="typed" data-typed-items="Sistemas Backend Escalables, Arquitecturas Distribuidas, Flujos Orientados a Eventos, Diseños Orientados al Dominio, Algoritmos Optimizados"></span>.</p>
-      <div class="hero-social-links">
-        <a href="mailto:mr.kegara@gmail.com"><i class="bi bi-envelope-fill"></i></a>
-        <a href="https://github.com/kegara" target="_blank"><i class="bi bi-github"></i></a>
-        <a href="https://linkedin.com/in/kegara" target="_blank"><i class="bi bi-linkedin"></i></a>
+<!-- NAV PANEL -->
+<nav class="nav__panel" id="nav-panel">
+  <div class="wrap grid">
+    <div class="menu-col span-3"><p class="t-label">Áreas</p><a href="#services">Backend escalable</a><a href="#services">Clean Architecture y CQRS</a><a href="#services">Observabilidad</a></div>
+    <div class="menu-col span-3"><p class="t-label">Trayectoria</p><a href="#trayectoria">Palace Resorts</a><a href="#trayectoria">Wayaweb</a><a href="#trayectoria">Universidad Politécnica</a></div>
+    <div class="menu-col span-3"><p class="t-label">Tecnologías</p><a href="#tecnologias">TypeScript y NestJS</a><a href="#tecnologias">Kafka y AWS SQS</a><a href="#tecnologias">Vue.js y Nuxt</a></div>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- HERO: split hero, texto a la izquierda, foto a la derecha -->
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Ingeniero de Software Senior</p>
+        <h1 id="hero-h">Sistemas backend escalables y Full Stack</h1>
+        <p class="hero__lead">Más de 4 años de experiencia diseñando y construyendo sistemas backend con DDD, Clean Architecture y CQRS. Lideró un servicio de cobranza con 4 proveedores de pago, foco en idempotencia, trazabilidad y observabilidad.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#trayectoria">Ver trayectoria</a><a class="btn btn--secondary" href="#tecnologias">Ver tecnologías</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="assets/img/profile-img.jpg" alt="Kevin García, ingeniero de software, Cancún" style="--ly-pos: 50% 50%" fetchpriority="high">
+      </div>
+    </div></div>
+  </section>
+
+  <!-- SERVICES: features-2x2 (each service one card) -->
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="services-h">Qué hace</h2></div>
+      <div class="grid grid--middle">
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Backend escalable</h3><p class="card__body-text">Microservicios con NestJS, REST, GraphQL y gRPC sobre MongoDB y SQL Server, comunicados con Kafka y AWS SQS.</p></div></div>
+        </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Limpieza de arquitectura</h3><p class="card__body-text">Domain-Driven Design, Clean Architecture y CQRS: objetos de valor, máquinas de estado y separación estricta entre comandos y consultas.</p></div></div>
+        </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Observabilidad</h3><p class="card__body-text">Datadog y CloudWatch: dashboards operativos, monitoreo de rendimiento y soporte de incidentes en producción.</p></div></div>
+        </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Full Stack</h3><p class="card__body-text">Vue.js y Nuxt en el frontend, conectando con APIs REST y GraphQL del backend.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <main id="main">
+  <!-- TRAYECTORIA: experience rows -->
+  <section class="section" id="trayectoria" aria-labelledby="trayectoria-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="trayectoria-h">Trayectoria profesional</h2></div>
+      <ul class="rows">
+        <li>
+          <span class="rows__name">Software Engineer II</span>
+          <p>Palace Resorts – Remoto · 2022-07 a 2026-12</p>
+          <span class="rows__value">Liderazgo técnico</span>
+        </li>
+        <li>
+          <span class="rows__name">Freelance Web Developer</span>
+          <p>Freelance · 2022-06 a 2022-07</p>
+          <span class="rows__value">Laravel y Vue.js</span>
+        </li>
+        <li>
+          <span class="rows__name">Full Stack Engineer</span>
+          <p>Wayaweb – Cancún · 2022-01 a 2022-06</p>
+          <span class="rows__value">Laravel y TALL stack</span>
+        </li>
+        <li>
+          <span class="rows__name">Project Lead</span>
+          <p>Universidad Politécnica de Quintana Roo – Cancún · 2020-12 a 2021-12</p>
+          <span class="rows__value">Cuatro plataformas en línea</span>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about section-bg">
-      <div class="container">
-        <div class="section-title">
-          <h2>Resumen Profesional</h2>
+  <!-- TECNOLOGÍAS: cards with tags -->
+  <section class="section" id="tecnologias" aria-labelledby="tecnologias-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="tecnologias-h">Tecnologías</h2></div>
+      <div class="grid grid--middle">
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Backend</h3><div class="skill-tags"><span class="skill-tag">TypeScript</span><span class="skill-tag">Node.js</span><span class="skill-tag">NestJS</span><span class="skill-tag">REST</span><span class="skill-tag">GraphQL</span><span class="skill-tag">gRPC</span><span class="skill-tag">Kafka</span><span class="skill-tag">AWS SQS</span></div></div></div>
         </div>
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid glass" alt="Kevin Foto">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Ingeniero de Software Senior</h3>
-            <p>
-              Software Engineer con más de 4 años de experiencia en sistemas backend y Full Stack. Asumí el liderazgo técnico de un servicio de cobranza con 4 proveedores de pago, con foco en idempotencia, trazabilidad y observabilidad. Experiencia con TypeScript, NestJS, Kafka, AWS SQS, Vue.js y Nuxt.
-            </p>
-            <p class="text-muted small"><em>Última actualización: Diciembre 2026</em></p>
-            <div class="row mt-4">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>mr.kegara@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Ubicación:</strong> <span>Cancún, Quintana Roo, México</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Teléfono:</strong> <span>+52 998 299 8613</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Idiomas:</strong> <span>Español (Nativo), Inglés (B2)</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Arquitectura</h3><div class="skill-tags"><span class="skill-tag">Domain-Driven Design</span><span class="skill-tag">Clean Architecture</span><span class="skill-tag">CQRS</span><span class="skill-tag">Microservicios</span><span class="skill-tag">Sistemas Distribuidos</span></div></div></div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-        <div class="section-title">
-          <h2>Trayectoria Profesional</h2>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Frontend</h3><div class="skill-tags"><span class="skill-tag">Vue.js</span><span class="skill-tag">Nuxt.js</span><span class="skill-tag">HTML</span><span class="skill-tag">CSS</span></div></div></div>
         </div>
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Experiencia</h3>
-            <div class="resume-item">
-              <h4>Software Engineer II</h4>
-              <h5>2022-07 - 2026-12</h5>
-              <p><em>Palace Resorts – Remoto</em></p>
-              <ul>
-                <li>Colaboré con Product Managers y stakeholders para convertir requerimientos y reglas de negocio en soluciones técnicas escalables.</li>
-                <li>Diseñé y desarrollé soluciones Full Stack utilizando NestJS, Vue.js y Nuxt sobre arquitecturas basadas en Domain-Driven Design, Clean Architecture y CQRS.</li>
-                <li>Implementé observabilidad con Datadog y CloudWatch para monitoreo, análisis de rendimiento, dashboards operativos y soporte de incidentes en producción.</li>
-                <li>Construí microservicios comunicados mediante REST, GraphQL, gRPC, Kafka y AWS SQS, con conexiones paralelas a MongoDB y SQL Server.</li>
-                <li>Gestioné recursos, revisé logs y realicé pruebas de carga en pods de Kubernetes, en colaboración con DevOps y QA.</li>
-                <li>Optimicé servicios críticos mediante refactorizaciones enfocadas en rendimiento, escalabilidad y mantenibilidad.</li>
-                <li>Elaboré reportes y análisis de producción para impulsar mejoras continuas basadas en métricas.</li>
-                <li>Mentoricé a 2 desarrolladores y 2 QA mediante sesiones de onboarding técnico, arquitectura y buenas prácticas.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Freelance Web Developer</h4>
-              <h5>2022-06 - 2022-07</h5>
-              <p><em>Freelance</em></p>
-              <ul>
-                <li>Lideré el desarrollo de aplicaciones web con Laravel y Vue.js a partir de diseños en Adobe XD.</li>
-                <li>Integré un proceso programado con APIs de terceros.</li>
-                <li>Administré ambientes de desarrollo y producción en IONOS, con control de versión y webhooks de CI/CD en GitHub.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Full Stack Engineer</h4>
-              <h5>2022-01 - 2022-06</h5>
-              <p><em>Wayaweb – Cancún</em></p>
-              <ul>
-                <li>Desarrollé proyectos en Laravel con énfasis en calidad de código y buenas prácticas, incluyendo blogs y APIs REST.</li>
-                <li>Guié la adopción e implementación del stack TALL de Laravel para mejorar la eficiencia del desarrollo.</li>
-                <li>Colaboré en el desarrollo de landing pages con Nuxt.js.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Project Lead</h4>
-              <h5>2020-12 - 2021-12</h5>
-              <p><em>Universidad Politécnica de Quintana Roo – Cancún</em></p>
-              <ul>
-                <li>Desarrollé cuatro plataformas en línea para difundir la oferta educativa de universidades y preparatorias de Quintana Roo.</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Educación</h3>
-            <div class="resume-item">
-              <h4>Ingeniería en Software</h4>
-              <h5>2018-09 - 2021-12</h5>
-              <p><em>Universidad Politécnica de Quintana Roo</em></p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Proyectos Destacados</h3>
-            <div class="resume-item">
-              <h4>Billing Service</h4>
-              <h5>2023</h5>
-              <p>Servicio financiero core de cobro de membresías. Asumí su liderazgo técnico.</p>
-              <ul>
-                <li>Integré y operé 4 proveedores de pago según las reglas de negocio sobre cómo y cuándo cobrar, en un servicio con más de 40,000 cobros de membresías.</li>
-                <li>Contribuí a elevar la recaudación del 85% a más del 90% de lo esperado.</li>
-                <li>Diseñé un esquema contra cobros duplicados con idempotencia, máquina de estados, bloqueo de registros y conciliación; los resultados inciertos pasaban a revisión manual.</li>
-                <li>Incrementé la capacidad de procesamiento hasta 3× con batches asíncronos y calibré la concurrencia mediante pruebas de carga.</li>
-                <li>Implementé trazabilidad, auditoría, notificaciones y monitores en Datadog y CloudWatch para detectar cobros faltantes.</li>
-                <li>Resolví el reprocesamiento de mensajes de tokenización en Kafka e integré webhooks de proveedores mediante AWS SQS.</li>
-                <li>Ajusté la configuración de Helm para corregir interrupciones de la tokenización al apagar pods.</li>
-                <li>Implementé pruebas unitarias y End-to-End para dar confiabilidad a despliegues y refactorizaciones.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Assignment Service</h4>
-              <h5>2024</h5>
-              <p>Servicio backend responsable de la distribución equitativa de carga de trabajo utilizando algoritmos de optimización matemáticamente validados.</p>
-              <ul>
-                <li>Distribuí 3000+ cuentas por ciclo entre 15 agentes utilizando IPFP / RAS.</li>
-                <li>Diseñé objetos de valor (Value Objects) matemáticos a nivel de dominio con análisis de factibilidad.</li>
-                <li>Implementé un wizard Full Stack para cargar asignaciones desde Excel, con vista previa, validación de errores e inserción en batch.</li>
-                <li>Cobertura de 57+ pruebas unitarias y flujos E2E.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Frontend Platform</h4>
-              <h5>2023</h5>
-              <p>Plataforma de membresías a gran escala.</p>
-              <ul>
-                <li>Trabajé en una plataforma con más de 420 componentes reutilizables en Vue.js y Nuxt.js, aplicando principios de DDD en la capa de UI.</li>
-              </ul>
-            </div>
-          </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Cloud & Observabilidad</h3><div class="skill-tags"><span class="skill-tag">AWS</span><span class="skill-tag">Docker</span><span class="skill-tag">Kubernetes</span><span class="skill-tag">Helm</span><span class="skill-tag">Datadog</span><span class="skill-tag">CloudWatch</span></div></div></div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= Skills Section ======= -->
-    <section id="technologies" class="section-bg">
-      <div class="container">
-        <div class="section-title">
-          <h2>Caja de Herramientas</h2>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Bases de datos</h3><div class="skill-tags"><span class="skill-tag">MongoDB</span><span class="skill-tag">SQL Server</span><span class="skill-tag">MySQL</span><span class="skill-tag">TypeORM</span><span class="skill-tag">Mongoose</span></div></div></div>
         </div>
-        <div class="row">
-          <div class="col-lg-3 col-md-6" data-aos="fade-up">
-            <div class="skill-card glass">
-              <h4>Backend Architect</h4>
-              <div class="skill-list">
-                <span class="skill-tag">TypeScript</span>
-                <span class="skill-tag">Node.js</span>
-                <span class="skill-tag">NestJS</span>
-                <span class="skill-tag">DDD</span>
-                <span class="skill-tag">Clean Arch</span>
-                <span class="skill-tag">CQRS</span>
-                <span class="skill-tag">REST</span>
-                <span class="skill-tag">GraphQL</span>
-                <span class="skill-tag">gRPC</span>
-                <span class="skill-tag">Kafka</span>
-                <span class="skill-tag">AWS SQS</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="skill-card glass">
-              <h4>Optimización y Datos</h4>
-              <div class="skill-list">
-                <span class="skill-tag">IPFP / RAS</span>
-                <span class="skill-tag">LPT</span>
-                <span class="skill-tag">MongoDB</span>
-                <span class="skill-tag">SQL Server</span>
-                <span class="skill-tag">MySQL</span>
-                <span class="skill-tag">TypeORM</span>
-                <span class="skill-tag">Mongoose</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="skill-card glass">
-              <h4>Arquitectura Cloud</h4>
-              <div class="skill-list">
-                <span class="skill-tag">Docker</span>
-                <span class="skill-tag">Kubernetes</span>
-                <span class="skill-tag">Helm</span>
-                <span class="skill-tag">AWS (SQS, CloudWatch)</span>
-                <span class="skill-tag">Datadog</span>
-                <span class="skill-tag">CI/CD</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="skill-card glass">
-              <h4>Pruebas y Calidad</h4>
-              <div class="skill-list">
-                <span class="skill-tag">Jest</span>
-                <span class="skill-tag">Playwright</span>
-                <span class="skill-tag">Pruebas Unitarias</span>
-                <span class="skill-tag">End-to-End</span>
-              </div>
-            </div>
-          </div>
+        <div class="span-3">
+          <div class="card tile"><div class="card__body"><h3 class="card__title">Pruebas</h3><div class="skill-tags"><span class="skill-tag">Jest</span><span class="skill-tag">Playwright</span><span class="skill-tag">Pruebas Unitarias</span><span class="skill-tag">End-to-End</span></div></div></div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio">
-      <div class="container">
-        <div class="section-title">
-          <h2>Portafolio</h2>
-          <p>Una colección de proyectos en los que he contribuido diseñando, construyendo y manteniendo sistemas.</p>
-        </div>
-
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">Todos</li>
-              <li data-filter=".filter-web">Web</li>
-              <li data-filter=".filter-app">Aplicaciones</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-          
-          <!-- Palace Elite (Live) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-PALACEELITE.svg" class="img-fluid p-5 bg-black" alt="Palace Elite">
-              <div class="portfolio-info">
-                <h4>Palace Elite</h4>
-                <p>Portal Corporativo de Real Estate y Vacation Club</p>
-                <div class="portfolio-links">
-                  <a href="https://portal.palaceelite.com/" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!--Thinkarun (Live) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-THINKARUN.png" class="img-fluid p-5 bg-black" alt="Thinkarun">
-              <div class="portfolio-info">
-                <h4>Thinkarun</h4>
-                <p>Plataforma para Carreras</p>
-                <div class="portfolio-links">
-                  <a href="https://thinkarun.com/" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Magnnus (Live) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-MAGNNUS.svg" class="img-fluid p-5 bg-black" alt="Magnnus">
-              <div class="portfolio-info">
-                <h4>Magnnus Center</h4>
-                <p>Servicios Corporativos y Finanzas</p>
-                <div class="portfolio-links">
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Luximia (Live) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-LUXIMIA.png" class="img-fluid p-5" alt="Luximia">
-              <div class="portfolio-info">
-                <h4>Luximia</h4>
-                <p>Desarrollo Inmobiliario de Lujo</p>
-                <div class="portfolio-links">
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Rycza (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-RYCZA.svg" class="img-fluid p-5 bg-white" alt="Rycza">
-              <div class="portfolio-info">
-                <h4>Rycza</h4>
-                <p>Soluciones de Impermeabilización y Construcción</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Amma Club (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-AMMA.png" class="img-fluid p-5" alt="Amma Club">
-              <div class="portfolio-info">
-                <h4>Amma Club</h4>
-                <p>Centro de Entretenimiento y Vida Nocturna</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- H2O Residences (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass" style="background-color: #143256;">
-              <img src="assets/img/portfolio/LOGO-H2O.webp" class="img-fluid p-5" alt="H2O">
-              <div class="portfolio-info">
-                <h4>H2O Residences</h4>
-                <p>Residencial de Lujo en Cancún</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- The Boat (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass bg-white">
-              <img src="assets/img/portfolio/LOGO-THE-BOAT.png" class="img-fluid p-5" alt="The Boat">
-              <div class="portfolio-info">
-                <h4>The Boat</h4>
-                <p>Desarrollo en Playa del Carmen</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Luximia Med (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass" style="background-color: #1A1C29;">
-              <img src="assets/img/portfolio/LOGO-LUXIMIAMED.png" class="img-fluid p-5" alt="Luximia Med">
-              <div class="portfolio-info">
-                <h4>Luximia Med</h4>
-                <p>Centro Médico y Especialidades</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Feria Vocacional (Static) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap glass bg-white">
-              <img src="assets/img/portfolio/LOGO-FERIA.png" class="img-fluid p-5" alt="Feria">
-              <div class="portfolio-info">
-                <h4>Feria Vocacional</h4>
-                <p>Evento Educativo Universitario (UPQROO)</p>
-                <!-- Deprecated/Down -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Virtual Fair App (Live/App Store) -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap glass">
-              <img src="assets/img/portfolio/LOGO-FERIA-VIRTUAL-APP.webp" class="img-fluid p-5" alt="Feria App">
-              <div class="portfolio-info">
-                <h4>Feria Virtual App</h4>
-                <p>Aplicación Móvil para Eventos Educativos</p>
-                <div class="portfolio-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.QuantumSpeed.proyectoferia" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer id="footer">
-    <div class="container text-center">
-      <div class="copyright">
-        &copy; 2026 <strong><span>Kevin García</span></strong>. Todos los derechos reservados
       </div>
     </div>
-  </footer>
+  </section>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- PORTAFOLIO: projects grid -->
+  <section class="section" id="portafolio" aria-labelledby="portafolio-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="portafolio-h">Portafolio</h2><p>Una colección de proyectos en los que he contribuido diseñando, construyendo y manteniendo sistemas.</p></div>
+      <div class="grid grid--middle">
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-PALACEELITE.svg" alt="Palace Elite" loading="lazy"></div><div class="card__body"><h3 class="card__title">Palace Elite</h3><p class="card__body-text">Portal corporativo de Real Estate y Vacation Club.</p><a class="link" href="https://portal.palaceelite.com/" target="_blank">Ver sitio<span class="m-arrow" aria-hidden="true"></span></a></div></div></div>
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-THINKARUN.png" alt="Thinkarun" loading="lazy"></div><div class="card__body"><h3 class="card__title">Thinkarun</h3><p class="card__body-text">Plataforma para carreras.</p><a class="link" href="https://thinkarun.com/" target="_blank">Ver sitio<span class="m-arrow" aria-hidden="true"></span></a></div></div></div>
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-MAGNNUS.svg" alt="Magnnus Center" loading="lazy"></div><div class="card__body"><h3 class="card__title">Magnnus Center</h3><p class="card__body-text">Servicios corporativos y finanzas.</p></div></div></div>
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-LUXIMIA.png" alt="Luximia" loading="lazy"></div><div class="card__body"><h3 class="card__title">Luximia</h3><p class="card__body-text">Desarrollo inmobiliario de lujo.</p></div></div></div>
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-FERIA-VIRTUAL-APP.webp" alt="Feria Virtual App" loading="lazy"></div><div class="card__body"><h3 class="card__title">Feria Virtual App</h3><p class="card__body-text">Aplicación móvil para eventos educativos.</p><a class="link" href="https://play.google.com/store/apps/details?id=com.QuantumSpeed.proyectoferia" target="_blank">Ver sitio<span class="m-arrow" aria-hidden="true"></span></a></div></div>
+        <div class="span-4"><div class="card tile"><div class="card__media"><img src="assets/img/portfolio/LOGO-FERIA.png" alt="Feria Vocacional" loading="lazy"></div><div class="card__body"><h3 class="card__title">Feria Vocacional</h3><p class="card__body-text">Evento educativo universitario (UPQROO).</p></div></div></div>
+    </div>
+  </section>
+</main>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+<!-- FOOTER CLOSING -->
+<footer class="footer closing" id="contacto" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head"><h2 id="close-h">Contacto</h2></div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:mr.kegara@example">Contactarme<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">K</span>Kevin García</a>
+          <p class="footer__lede">Ingeniero de Software Senior. Sistemas backend escalables, DDD, Clean Architecture y CQRS.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Trayectoria</h3><ul><li><a href="#trayectoria">Palace Resorts</a></li><li><a href="#trayectoria">Wayaweb</a></li><li><a href="#trayectoria">Universidad Politécnica</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Tecnologías</h3><ul><li><a href="#tecnologias">NestJS y TypeScript</a></li><li><a href="#tecnologias">Kafka y AWS SQS</a></li><li><a href="#tecnologias">Vue.js y Nuxt</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Más</h3><ul><li><a href="#servicios">Servicios</a></li><li><a href="#portafolio">Portafolio</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Kevin García &nbsp; <a href="privacy.html">Privacidad</a> &nbsp; <a href="terms.html">Términos</a></span>
+        <div class="socials"></div>
+        <a class="credits" href="#">Fotografías propias y del cliente</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
 </body>
-
 </html>
