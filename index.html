@@ -110,6 +110,7 @@
 
       <ol class="timeline">
         <li class="timeline__item">
+          <div class="timeline__dot dot--P">P</div>
           <time class="timeline__date" datetime="2022-07">Jul 2022 – actualidad</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Software Engineer II</h3>
@@ -123,6 +124,7 @@
           </div>
         </li>
         <li class="timeline__item">
+          <div class="timeline__dot dot--W">W</div>
           <time class="timeline__date" datetime="2022-01">Ene 2022 – Jun 2022</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Full Stack Engineer</h3>
@@ -133,6 +135,7 @@
           </div>
         </li>
         <li class="timeline__item">
+          <div class="timeline__dot dot--F">F</div>
           <time class="timeline__date" datetime="2022-06">Jun 2022 – Jul 2022</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Freelance Web Developer</h3>
@@ -143,6 +146,7 @@
           </div>
         </li>
         <li class="timeline__item">
+          <div class="timeline__dot dot--U">U</div>
           <time class="timeline__date" datetime="2020-12">Dic 2020 – Dic 2021</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Project Lead</h3>
@@ -169,6 +173,9 @@
 
         <article class="case-card">
           <header class="case-card__head">
+            <svg class="case-card__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2L4 7l8 5 8-5-5.35 3.03L14 21l-7-3.86L12 2zM2 17l5.59-3.07L12 21 18.41 14.07 5.59 5.43L2 17z" fill="#C9A24A"/>
+            </svg>
             <span class="case-card__tag">Sistemas de pago</span>
             <h3 class="case-card__title">Protección contra cobros duplicados</h3>
           </header>
@@ -194,6 +201,9 @@
 
         <article class="case-card">
           <header class="case-card__head">
+            <svg class="case-card__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="#1E3A4A"/><path d="M12 6v6l4 2" stroke="#C9A24A" stroke-width="2" fill="none"/><circle cx="8" cy="8" r="2" fill="#C9A24A"/><circle cx="16" cy="16" r="2" fill="#C9A24A"/>
+            </svg>
             <span class="case-card__tag">Observabilidad</span>
             <h3 class="case-card__title">Monitoreo y alertas en producción</h3>
           </header>
@@ -351,9 +361,19 @@
         <a class="btn btn--accent btn--wide" href="mailto:mr.kegara@gmail.com?subject=Consulta:%20rol%20senior%20backend%20remoto&amp;body=Hola%20Kevin,%20me%20interesa%20hablar%20sobre%20una%20oposici%C3%B3n%20senior%20backend%20remoto.%0A%0ARol:%20%0ARango%20salarial:%20%0AModalidad:%20%0A%0AContexto:%20">Contactar por correo</a>
       </div>
       <div class="contact-links">
-        <a href="https://linkedin.com/in/kegara" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://linkedin.com/in/kegara" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect width="4" height="12" x="2" y="9" rx="2"/>
+            <circle cx="4" cy="4" r="2"/>
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          </svg>
+        </a>
         <span aria-hidden="true">·</span>
-        <a href="https://github.com/kegara" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/kegara" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-.77-.01-1.49-2.013.365-2.44-.975-2.44-.975-.414-1.041-1.01-1.39-1.01-1.39-.836-.573.063-.561.063-.561 1.204.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.333-.57-1.46-.106-3.04 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.464 1.59.03 2.97-.106 3.04.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.475 5.92.43.372.823 1.102.823 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+        </a>
       </div>
     </div>
   </section>
@@ -538,5 +558,13 @@
 
 })();
 </script>
+
+<!-- Scroll down arrow -->
+<a class="scroll-down" href="#sobre-mi" aria-label="Desplazarse a la siguiente sección" role="button">
+  <svg class="scroll-down__icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 5v14M19 12l-7 7-7-7"/>
+  </svg>
+</a>
+
 </body>
 </html>
