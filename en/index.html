@@ -13,6 +13,8 @@
 <link rel="icon" href="../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#070708">
+<link rel="alternate" hreflang="es" href="../">
+<link rel="alternate" hreflang="en" href="./">
 <!-- Tailwind bundle local -->
 <link rel="stylesheet" href="../assets/vendor/tailwind/tailwind.min.css">
 <!-- Capa de diseño personalizada -->
@@ -283,44 +285,44 @@
             </linearGradient>
           </defs>
 
-          <!-- Capa 1: Datos y registro -->
+          <!-- Layer 1: Data & logging -->
           <g class="diagram__layer">
             <rect x="50" y="190" width="190" height="80" rx="8" fill="url(#layer1)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
-            <text x="145" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Datos y registro</text>
-            <text x="145" y="242" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">registro de eventos</text>
-            <text x="145" y="256" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">estado de transacciones</text>
+            <text x="145" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Data &amp; logging</text>
+            <text x="145" y="242" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">event log</text>
+            <text x="145" y="256" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">transaction state</text>
           </g>
 
-          <!-- Capa 2: Dominio -->
+          <!-- Layer 2: Domain -->
           <g class="diagram__layer">
             <rect x="265" y="110" width="190" height="140" rx="8" fill="url(#layer2)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
-            <text x="360" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Dominio</text>
-            <text x="360" y="162" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">reglas de negocio</text>
-            <text x="360" y="178" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">idempotencia</text>
-            <text x="360" y="194" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">estados y transiciones</text>
+            <text x="360" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Domain</text>
+            <text x="360" y="162" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">business rules</text>
+            <text x="360" y="178" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">idempotency</text>
+            <text x="360" y="194" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">states &amp; transitions</text>
           </g>
 
-          <!-- Capa 3: Aplicación -->
+          <!-- Layer 3: Application -->
           <g class="diagram__layer">
             <rect x="480" y="40" width="190" height="180" rx="8" fill="url(#layer3)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
-            <text x="575" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Aplicación</text>
-            <text x="575" y="92" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">orquestación de servicios</text>
-            <text x="575" y="108" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">colas y workers</text>
-            <text x="575" y="124" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">APIs y webhooks</text>
-            <text x="575" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">monitoreo y alertas</text>
+            <text x="575" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Application</text>
+            <text x="575" y="92" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">service orchestration</text>
+            <text x="575" y="108" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">queues &amp; workers</text>
+            <text x="575" y="124" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">APIs &amp; webhooks</text>
+            <text x="575" y="140" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">monitoring &amp; alerts</text>
           </g>
 
-          <!-- Flechas -->
+          <!-- Arrows -->
           <path d="M575 220 L575 240" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
           <path d="M360 250 L360 270" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
           <path d="M145 190 L145 170" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
           <path d="M360 110 L360 90" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
 
-          <!-- Etiquetas de flujo -->
-          <text x="610" y="235" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">persistir</text>
-          <text x="395" y="265" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">validar</text>
-          <text x="180" y="180" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">consultar</text>
-          <text x="395" y="100" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">ejecutar</text>
+          <!-- Flow labels -->
+          <text x="610" y="235" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">persist</text>
+          <text x="395" y="265" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">validate</text>
+          <text x="180" y="180" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">query</text>
+          <text x="395" y="100" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">execute</text>
         </svg>
       </figure>
     </div>
