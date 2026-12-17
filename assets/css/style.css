@@ -602,13 +602,6 @@ p { max-width: 65ch; }
   border-color: rgba(201, 162, 74, 0.45);
   color: var(--color-ink);
 }
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--color-accent);
-  margin-bottom: 0.875rem;
-  font-family: var(--font-mono);
-}
 .stack__group ul {
   list-style: none;
   padding: 0;
@@ -732,35 +725,27 @@ p { max-width: 65ch; }
    Section divider arrow - small arrow between sections
    -------------------------------------------------------------- */
 .section-divider-arrow {
-  display: block;
-  width: 100%;
-  max-width: 7.5rem;
-  height: 1.25rem;
-  margin: 2.5rem auto 0 auto;
-  opacity: 0.4;
-  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: -1.125rem auto;
+  position: relative;
+  z-index: 5;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-accent);
+  cursor: pointer;
+  padding: 0;
+  transition: border-color var(--dur-fast) ease, background var(--dur-fast) ease, transform var(--dur-fast) ease;
 }
-.section-divider-arrow path {
-  stroke-linecap: round;
-  stroke-linejoin: round;
+.section-divider-arrow:hover {
+  border-color: var(--color-accent);
+  background: var(--color-surface-2);
+  transform: translateY(2px);
 }
-.section-divider-arrow__icon {
-  width: 100%;
-  height: 100%;
-  stroke: var(--color-accent);
-  stroke-width: 1.5;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  animation: bounce 3s ease-in-out infinite;
-}
-@keyframes bounce {
-  0%, 65%, 100% { transform: translateY(0); }
-  75% { transform: translateY(-0.375rem); }
-  85% { transform: translateY(0); }
-  92% { transform: translateY(-0.1875rem); }
-}
-html.reduced-motion .section-divider-arrow__icon { animation: none !important; }
 
 /* --------------------------------------------------------------
    Focus visible (accessibility)
