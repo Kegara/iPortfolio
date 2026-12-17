@@ -13,14 +13,15 @@
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#070708">
+<!-- Tipografía: display serif + cuerpo sans + mono técnico (Google Fonts) -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+Pro:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap">
 <!-- Tailwind bundle local -->
 <link rel="stylesheet" href="assets/vendor/tailwind/tailwind.min.css">
 <!-- Capa de diseño personalizada -->
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<a class="skip-link" href="#top">Saltar al contenido</a>
 
 <!-- ======================== NAVEGACIÓN ======================== -->
 <header class="nav" id="nav" role="banner">
@@ -32,7 +33,7 @@
     <nav class="nav__links" aria-label="Principal">
       <a class="nav__link" href="#sobre-mi">Sobre mí</a>
       <a class="nav__link" href="#experiencia">Experiencia</a>
-      <a class="nav__link" href="#casos">Casos</a>
+      <a class="nav__link" href="#casos">Contribuciones</a>
       <a class="nav__link" href="#stack">Stack</a>
       <a class="nav__link" href="#contacto">Contacto</a>
     </nav>
@@ -48,7 +49,7 @@
     <div class="container nav__panel-grid">
       <a class="nav__panel-link" href="#sobre-mi">Sobre mí</a>
       <a class="nav__panel-link" href="#experiencia">Experiencia</a>
-      <a class="nav__panel-link" href="#casos">Casos</a>
+      <a class="nav__panel-link" href="#casos">Contribuciones</a>
       <a class="nav__panel-link" href="#stack">Stack</a>
       <a class="nav__panel-link" href="#contacto">Contacto</a>
       <a class="nav__panel-link btn btn--accent" href="mailto:mr.kegara@gmail.com?subject=Consulta:%20rol%20senior%20backend%20remoto">Contactar por correo</a>
@@ -56,40 +57,44 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" class="mt-4">
 
-  <!-- ======================== HERO ======================== -->
+    <!-- ======================== HERO ======================== -->
   <section class="hero" id="hero" aria-labelledby="hero-title">
     <div class="container hero__content">
       <div class="hero__text">
         <p class="hero__kicker">Ingeniero de Software</p>
         <h1 id="hero-title">Backend engineer para sistemas distribuidos y pagos</h1>
-        <p class="hero__subtitle">Diseño y construyo servicios backend confiables, arquitecturas distribuidas y sistemas de pago que operan en producción.</p>
+        <p class="hero__subtitle">Software Engineer con más de 4 años de experiencia en sistemas backend y Full Stack. Lideré técnicamente un servicio de cobranza con varios proveedores de pago, con foco en idempotencia, trazabilidad y observabilidad.</p>
 
         <div class="hero__rotating" aria-live="polite" aria-atomic="true" role="status">
-          <span class="hero__rotating-prefix">Enfoque: </span>
-          <span class="hero__rotating-word" id="rotating-word">TypeScript y NestJS</span>
+          <span class="hero__rotating-prefix">Stack: </span>
+          <span class="hero__rotating-word" id="rotating-word">TypeScript, NestJS, Kafka</span>
+          <br class=""></br>
         </div>
 
         <div class="hero__ctas">
-          <a class="btn btn--accent" href="#casos">Ver casos</a>
+          <a class="btn btn--accent" href="#casos">Ver contribuciones</a>
           <a class="btn btn--ghost" href="#contacto">Contactar</a>
         </div>
       </div>
     </div>
   </section>
-
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
   <!-- ======================== SOBRE MÍ ======================== -->
   <section class="section" id="sobre-mi" aria-labelledby="sobre-title">
     <div class="container">
-      <header class="section__head">
+      <header class="section__head reveal">
         <p class="kicker">Sobre mí</p>
         <h2 id="sobre-title">Ingeniero de Software con enfoque en backend</h2>
       </header>
       <div class="about__grid">
         <div class="about__text">
-          <p>Soy ingeniero de software con experiencia en el desarrollo de sistemas backend, arquitecturas distribuidas y plataformas de pago. Trabajo principalmente con TypeScript, NestJS, Node.js, Kafka, AWS, Docker y Kubernetes.</p>
-          <p>Mi foco está en construir servicios confiables, mantenibles y observables, aplicando principios de arquitectura limpia y diseño orientado al dominio.</p>
+          <p>Software Engineer con más de 4 años de experiencia en sistemas backend y Full Stack. Asumí el liderazgo técnico de un servicio de cobranza con varios proveedores de pago, con foco en idempotencia, trazabilidad y observabilidad. Experiencia con TypeScript, NestJS, Kafka, AWS SQS, Vue.js y Nuxt.</p>
+          <p>Aplico arquitectura limpia, diseño orientado al dominio y CQRS para construir servicios confiables, mantenibles y observables.</p>
         </div>
         <dl class="about__facts">
           <div><dt>Foco</dt><dd>Backend, sistemas distribuidos, pagos</dd></div>
@@ -99,83 +104,93 @@
       </div>
     </div>
   </section>
-
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
   <!-- ======================== EXPERIENCIA ======================== -->
   <section class="section" id="experiencia" aria-labelledby="exp-title">
     <div class="container">
-      <header class="section__head">
+      <header class="section__head reveal">
         <p class="kicker">Experiencia</p>
         <h2 id="exp-title">Trayectoria profesional</h2>
       </header>
 
       <ol class="timeline">
-        <li class="timeline__item">
+        <li class="timeline__item reveal" style="--i: 0">
           <div class="timeline__dot dot--P">P</div>
-          <time class="timeline__date" datetime="2022-07">Jul 2022 – actualidad</time>
+          <time class="timeline__date" datetime="2026-12">Jul 2022 – Dic 2026</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Software Engineer II</h3>
-            <p class="timeline__org">Palace Resorts · Remoto</p>
+            <p class="timeline__org">Empresa de hospitalidad · Remoto</p>
             <ul class="timeline__bullets">
-              <li>Liderazgo técnico en servicios de cobranza y pagos con enfoque en disponibilidad y trazabilidad.</li>
-              <li>Implementé protección contra cobros duplicados, monitoreo y alertas, y procesamiento asíncrono de eventos.</li>
-              <li>Desarrollé microservicios comunicados por colas de mensajería y APIs REST/GraphQL.</li>
-              <li>Mentoría a desarrolladores y QA, optimización de servicios críticos y pruebas de carga en entornos de contenedores.</li>
+              <li>Colaboré con Product Managers y stakeholders para convertir requerimientos y reglas de negocio en soluciones técnicas escalables.</li>
+              <li>Diseñé y desarrollé soluciones Full Stack utilizando NestJS, Vue.js y Nuxt sobre arquitecturas basadas en Domain-Driven Design, Clean Architecture y CQRS.</li>
+              <li>Implementé observabilidad para monitoreo, análisis de rendimiento, dashboards operativos y soporte de incidentes en producción.</li>
+              <li>Construí microservicios comunicados mediante REST, GraphQL, colas de mensajería y APIs, con conexiones a bases de datos NoSQL y relacionales.</li>
+              <li>Gestioné recursos, revisé logs y realicé pruebas de carga en entornos de contenedores y orquestación, en colaboración con DevOps y QA.</li>
+              <li>Optimicé servicios críticos mediante refactorizaciones enfocadas en rendimiento, escalabilidad y mantenibilidad.</li>
+              <li>Elaboré reportes y análisis de producción para impulsar mejoras continuas basadas en métricas.</li>
+              <li>Mentoricé a desarrolladores y QA mediante sesiones de onboarding técnico, arquitectura y buenas prácticas.</li>
             </ul>
           </div>
         </li>
-        <li class="timeline__item">
-          <div class="timeline__dot dot--W">W</div>
-          <time class="timeline__date" datetime="2022-01">Ene 2022 – Jun 2022</time>
-          <div class="timeline__content">
-            <h3 class="timeline__role">Full Stack Engineer</h3>
-            <p class="timeline__org">Wayaweb · Cancún</p>
-            <ul class="timeline__bullets">
-              <li>Desarrollo de aplicaciones Full Stack con enfoque en entregas de producción.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="timeline__item">
+        <li class="timeline__item reveal" style="--i: 1">
           <div class="timeline__dot dot--F">F</div>
-          <time class="timeline__date" datetime="2022-06">Jun 2022 – Jul 2022</time>
+          <time class="timeline__date" datetime="2022-07">Jun 2022 – Jul 2022</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Freelance Web Developer</h3>
-            <p class="timeline__org">Freelance · Cancún</p>
+            <p class="timeline__org">Proyectos independientes · Cancún</p>
             <ul class="timeline__bullets">
-              <li>Proyectos de desarrollo web para clientes independientes.</li>
+              <li>Lideré el desarrollo de aplicaciones web con Laravel y Vue.js a partir de diseños UX.</li>
+              <li>Integré un proceso programado con APIs de terceros.</li>
+              <li>Administré ambientes de desarrollo y producción en un proveedor de hosting, con control de versiones y CI/CD.</li>
             </ul>
           </div>
         </li>
-        <li class="timeline__item">
+        <li class="timeline__item reveal" style="--i: 2">
+          <div class="timeline__dot dot--W">W</div>
+          <time class="timeline__date" datetime="2022-06">Ene 2022 – Jun 2022</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Full Stack Engineer</h3>
+            <p class="timeline__org">Agencia digital · Cancún</p>
+            <ul class="timeline__bullets">
+              <li>Desarrollé proyectos en Laravel con énfasis en calidad de código y buenas prácticas, incluyendo blogs y APIs REST.</li>
+              <li>Guié la adopción e implementación de un stack moderno de Laravel para mejorar la eficiencia del desarrollo.</li>
+              <li>Colaboré en el desarrollo de landing pages con Nuxt.js.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item reveal" style="--i: 3">
           <div class="timeline__dot dot--U">U</div>
-          <time class="timeline__date" datetime="2020-12">Dic 2020 – Dic 2021</time>
+          <time class="timeline__date" datetime="2021-12">Dic 2020 – Dic 2021</time>
           <div class="timeline__content">
             <h3 class="timeline__role">Project Lead</h3>
-            <p class="timeline__org">Universidad Politécnica de Quintana Roo · Cancún</p>
+            <p class="timeline__org">Universidad pública · Cancún</p>
             <ul class="timeline__bullets">
-              <li>Liderazgo de proyectos académicos y plataformas en línea.</li>
+              <li>Desarrollé cuatro plataformas en línea para difundir la oferta educativa de instituciones de Quintana Roo.</li>
             </ul>
           </div>
         </li>
       </ol>
     </div>
   </section>
-
-  <!-- ======================== CASOS ======================== -->
-  <section class="section" id="casos" aria-labelledby="casos-title">
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
+ <section class="section" id="casos" aria-labelledby="casos-title">
     <div class="container">
-      <header class="section__head">
+      <header class="section__head reveal">
         <p class="kicker">Casos de estudio</p>
         <h2 id="casos-title">Problemas resueltos</h2>
-        <p class="section__lead">Descripciones generales de desafíos técnicos, enfoque y aprendizaje. Sin datos internos.</p>
+        <p class="section__lead">Descripciones generales de desafíos técnicos, enfoque y aprendizaje.</p>
       </header>
 
       <div class="cases__grid">
 
-        <article class="case-card">
+        <article class="case-card reveal" style="--i: 0">
           <header class="case-card__head">
-            <svg class="case-card__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 2L4 7l8 5 8-5-5.35 3.03L14 21l-7-3.86L12 2zM2 17l5.59-3.07L12 21 18.41 14.07 5.59 5.43L2 17z" fill="#C9A24A"/>
-            </svg>
             <span class="case-card__tag">Sistemas de pago</span>
             <h3 class="case-card__title">Protección contra cobros duplicados</h3>
           </header>
@@ -199,11 +214,8 @@
           </div>
         </article>
 
-        <article class="case-card">
+        <article class="case-card reveal" style="--i: 1">
           <header class="case-card__head">
-            <svg class="case-card__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="12" r="10" fill="#1E3A4A"/><path d="M12 6v6l4 2" stroke="#C9A24A" stroke-width="2" fill="none"/><circle cx="8" cy="8" r="2" fill="#C9A24A"/><circle cx="16" cy="16" r="2" fill="#C9A24A"/>
-            </svg>
             <span class="case-card__tag">Observabilidad</span>
             <h3 class="case-card__title">Monitoreo y alertas en producción</h3>
           </header>
@@ -227,7 +239,7 @@
           </div>
         </article>
 
-        <article class="case-card">
+        <article class="case-card reveal" style="--i: 2">
           <header class="case-card__head">
             <span class="case-card__tag">Arquitectura</span>
             <h3 class="case-card__title">Procesamiento asíncrono de eventos</h3>
@@ -253,32 +265,35 @@
         </article>
 
       </div>
-
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
       <!-- Diagrama SVG de tres capas -->
       <figure class="diagram" aria-labelledby="diagram-title">
         <figcaption id="diagram-title" class="diagram__title">Arquitectura en tres capas</figcaption>
         <svg class="diagram__svg" viewBox="0 0 720 300" role="img" aria-label="Diagrama de tres capas: Datos y registro, Dominio y Aplicación, con flechas de flujo entre ellas.">
           <defs>
             <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
-              <path d="M0,0 L0,7 L9,3.5 Z" fill="#c9a24f"/>
+              <path d="M0,0 L0,7 L9,3.5 Z" fill="#c9a24f"></path>
             </marker>
             <linearGradient id="layer1" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.12"/>
-              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"/>
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.12"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
             </linearGradient>
             <linearGradient id="layer2" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.08"/>
-              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"/>
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.08"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
             </linearGradient>
             <linearGradient id="layer3" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.06"/>
-              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"/>
+              <stop offset="0%" stop-color="#c9a24f" stop-opacity="0.06"></stop>
+              <stop offset="100%" stop-color="#0f0f11" stop-opacity="0"></stop>
             </linearGradient>
           </defs>
 
           <!-- Capa 1: Datos y registro -->
           <g class="diagram__layer">
-            <rect x="50" y="190" width="190" height="80" rx="8" fill="url(#layer1)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"/>
+            <rect x="50" y="190" width="190" height="80" rx="8" fill="url(#layer1)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
             <text x="145" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Datos y registro</text>
             <text x="145" y="242" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">registro de eventos</text>
             <text x="145" y="256" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">estado de transacciones</text>
@@ -286,7 +301,7 @@
 
           <!-- Capa 2: Dominio -->
           <g class="diagram__layer">
-            <rect x="265" y="110" width="190" height="140" rx="8" fill="url(#layer2)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"/>
+            <rect x="265" y="110" width="190" height="140" rx="8" fill="url(#layer2)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
             <text x="360" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Dominio</text>
             <text x="360" y="162" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">reglas de negocio</text>
             <text x="360" y="178" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">idempotencia</text>
@@ -295,7 +310,7 @@
 
           <!-- Capa 3: Aplicación -->
           <g class="diagram__layer">
-            <rect x="480" y="40" width="190" height="180" rx="8" fill="url(#layer3)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"/>
+            <rect x="480" y="40" width="190" height="180" rx="8" fill="url(#layer3)" stroke="#c9a24f" stroke-width="1.5" opacity="0.7"></rect>
             <text x="575" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#c9a24f" font-weight="600">Aplicación</text>
             <text x="575" y="92" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">orquestación de servicios</text>
             <text x="575" y="108" text-anchor="middle" font-family="monospace" font-size="11" fill="#c4c4c4">colas y workers</text>
@@ -304,10 +319,10 @@
           </g>
 
           <!-- Flechas -->
-          <path d="M575 220 L575 240" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"/>
-          <path d="M360 250 L360 270" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"/>
-          <path d="M145 190 L145 170" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"/>
-          <path d="M360 110 L360 90" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"/>
+          <path d="M575 220 L575 240" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
+          <path d="M360 250 L360 270" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7"></path>
+          <path d="M145 190 L145 170" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
+          <path d="M360 110 L360 90" stroke="#c9a24f" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.7" style="marker-start:url(#arrow);"></path>
 
           <!-- Etiquetas de flujo -->
           <text x="610" y="235" text-anchor="middle" font-family="monospace" font-size="10" fill="#777">persistir</text>
@@ -318,11 +333,14 @@
       </figure>
     </div>
   </section>
-
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
   <!-- ======================== STACK ======================== -->
   <section class="section" id="stack" aria-labelledby="stack-title">
     <div class="container">
-      <header class="section__head">
+      <header class="section__head reveal">
         <p class="kicker">Stack</p>
         <h2 id="stack-title">Tecnologías por disciplina</h2>
       </header>
@@ -330,29 +348,117 @@
         <div class="stack__group">
           <h3>Backend</h3>
           <ul>
-            <li>TypeScript</li><li>NestJS</li><li>Node.js</li>
-          </ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>TypeScript</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Node.js</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>NestJS</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>REST</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>GraphQL</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>gRPC</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Kafka</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>AWS SQS</li>
+        </ul>
         </div>
         <div class="stack__group">
-          <h3>Infraestructura</h3>
+          <h3>Arquitectura</h3>
           <ul>
-            <li>Kafka</li><li>AWS</li><li>Docker</li><li>Kubernetes</li>
-          </ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Domain-Driven Design</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Clean Architecture</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>CQRS</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Microservicios</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Sistemas Distribuidos</li>
+        </ul>
         </div>
         <div class="stack__group">
-          <h3>Sistemas</h3>
+          <h3>Frontend</h3>
           <ul>
-            <li>Sistemas distribuidos</li><li>Plataformas de pago</li><li>Arquitectura limpia</li>
-          </ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Vue.js</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Nuxt.js</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>HTML</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>CSS</li>
+        </ul>
+        </div>
+        <div class="stack__group">
+          <h3>Cloud & Observabilidad</h3>
+          <ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>AWS (SQS, CloudWatch)</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Docker</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Kubernetes</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Helm</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>observabilidad</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>CI/CD</li>
+        </ul>
+        </div>
+        <div class="stack__group">
+          <h3>Bases de Datos</h3>
+          <ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>MongoDB</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>SQL Server</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>MySQL</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>TypeORM</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Mongoose</li>
+        </ul>
+        </div>
+        <div class="stack__group">
+          <h3>Testing</h3>
+          <ul>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Jest</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Playwright</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>Pruebas Unitarias</li>
+            <li><svg class="stack__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>End-to-End</li>
+        </ul>
         </div>
       </div>
     </div>
   </section>
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
+  <!-- ======================== EDUCACIÓN ======================== -->
+  <section class="section" id="educacion" aria-labelledby="educ-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Educación</p>
+        <h2 id="educ-title">Formación académica</h2>
+      </header>
+      <div class="timeline">
+        <div class="timeline__item reveal" style="--i: 4">
+          <time class="timeline__date" datetime="2021-12">2018 – 2021</time>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Ingeniería en Software</h3>
+            <p class="timeline__org">Universidad pública · Cancún</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
+  <!-- ======================== CERTIFICACIONES E IDIOMAS ======================== -->
+  <section class="section" id="certificaciones" aria-labelledby="cert-title">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Certificaciones e Idiomas</p>
+        <h2 id="cert-title">Certificaciones e idiomas</h2>
+      </header>
+      <dl class="about__facts">
+        <div><dt>Certificaciones</dt><dd>Fundamentos de nube • Certificado de inglés (78/100) • Fundamentos de datos</dd></div>
+        <div><dt>Cursos</dt><dd>TypeScript, JavaScript Moderno, ES2024, APIs HTML5 • Desarrollo web online</dd></div>
+        <div><dt>Idiomas</dt><dd>Español (Nativo) • Inglés (B2)</dd></div>
+      </dl>
+    </div>
+  </section>
+  <!-- Arrow down to next section -->
+  <svg class="section-divider-arrow" viewBox="0 0 100 20" aria-hidden="true">
+    <path class="section-divider-arrow__icon" d="M10 2 L45 2 L45 18 L55 18 L55 2 L90 2 M50 2 L50 18" stroke="#C9A24A" stroke-width="1.5" fill="none" opacity="0.3"/>
+  </svg>
 
-  <!-- ======================== CONTACTO ======================== -->
+<!-- ======================== CONTACTO ======================== -->
   <section class="section" id="contacto" aria-labelledby="contacto-title">
     <div class="container">
-      <header class="section__head">
+      <header class="section__head reveal">
         <p class="kicker">Contacto</p>
         <h2 id="contacto-title">Hablemos de la oportunidad</h2>
         <p class="section__lead">Disponible para roles senior backend remotos. Para que la conversación vaya directo a la oferta, indíca en el asunto el rol, el rango salarial y la modalidad.</p>
@@ -396,7 +502,7 @@
         <ul>
           <li><a href="#sobre-mi">Sobre mí</a></li>
           <li><a href="#experiencia">Experiencia</a></li>
-          <li><a href="#casos">Casos</a></li>
+          <li><a href="#casos">Contribuciones</a></li>
           <li><a href="#stack">Stack</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
@@ -556,15 +662,42 @@
     revealEls.forEach(el => el.classList.add('reveal--visible'));
   }
 
+  // ---------- Cursor glow ----------
+  if (
+    window.matchMedia('(pointer: fine)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    glow.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(glow);
+
+    let rafId = null;
+    let mx = 0;
+    let my = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      if (!glow.classList.contains('cursor-glow--active')) {
+        glow.classList.add('cursor-glow--active');
+      }
+      if (!rafId) {
+        rafId = requestAnimationFrame(() => {
+          glow.style.left = mx + 'px';
+          glow.style.top = my + 'px';
+          rafId = null;
+        });
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      glow.classList.remove('cursor-glow--active');
+    });
+  }
+
 })();
 </script>
-
-<!-- Scroll down arrow -->
-<a class="scroll-down" href="#sobre-mi" aria-label="Desplazarse a la siguiente sección" role="button">
-  <svg class="scroll-down__icon" viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M12 5v14M19 12l-7 7-7-7"/>
-  </svg>
-</a>
 
 </body>
 </html>
