@@ -883,6 +883,7 @@ button:focus-visible {
 .nav__panel {
   position: fixed;
   top: 0; right: 0; bottom: 0;
+  height: 100dvh;
   width: 70%;
   max-width: 17.5rem;
   background: var(--color-surface);
@@ -914,7 +915,15 @@ button:focus-visible {
 .nav__panel-link.btn { width: 100%; justify-content: center; }
 
 .nav__link--active { color: var(--color-accent); font-weight: 600; }
-.nav--scrolled { padding: 0.375rem 0; backdrop-filter: blur(0.875rem); -webkit-backdrop-filter: blur(0.875rem); }
+.nav--scrolled {
+  padding: 0.375rem 0;
+  backdrop-filter: blur(0.875rem);
+  -webkit-backdrop-filter: blur(0.875rem);
+}
+.nav--scrolled .nav__panel {
+  backdrop-filter: blur(0.875rem);
+  -webkit-backdrop-filter: blur(0.875rem);
+}
 
 /* Breakpoints: 22.5rem, 48rem, 64rem, 90rem */
 @media (min-width: 769px) {
